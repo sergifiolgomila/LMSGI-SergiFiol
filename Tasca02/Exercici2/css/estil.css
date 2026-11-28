@@ -1,0 +1,58 @@
+
+/*Estils per la capçalera */
+header {
+    background-color: #2c3e50; /*Color de fons indicat. */
+    color : white; /*Text blanc. */
+    display: flex; /*Activam flexbox. */
+    justify-content: space-between; /*Separam títol i navegació. */
+    flex: 0 0 100%;
+    
+}
+
+nav ul {
+    display : flex; /*Activam flexbox. */
+    gap: 20px; /*Separam els elements de navegació, perquè sinó queden solapats. */
+}
+
+nav a {
+    color : white; /*He cambiat el color a blanc perquè sinó la barra de navegació apenes es podia llegir. */
+}
+
+nav a:hover {
+    color: #27ae60; /*L'efecte hover de la navegació. El color canvia a ver al pasar-hi el ratolí damunt. */
+}
+
+body {
+    display: flex; /*Activam flexbox. */
+    flex-wrap: wrap; /* Permet colocar el header, main i aside, i footer en diferents files. */
+    justify-content: space-between;
+}
+
+main {
+    flex: 0 0 70%; /*El main ocupa un 70% de l'amplada. */
+}
+
+article {
+    
+    background-color : white;
+    box-shadow: 0 3px 6px lightslategray; /*Indicam cuants pixels volem d'ombra i el color. */
+    border-left : 4px solid #27ae60; /*Vorera a l'esquerra 1. */
+}
+aside {
+    flex: 0 0 28%; /*L'aside ocupa un 28% de l'amplada. */
+    background-color: #ecf0f1 ;
+}
+aside h2 {
+    color: darkgreen; /*Posam el títol de l'aside de color verd fosc. */
+}
+
+aside li::marker {
+    color: #27ae60 ; /*Canvia el color dels punts de la llista. */
+}
+
+footer {
+    background-color: #2c3e50; /*Color de fons indicat. */
+    color : lightgray; /*Text gris clar. */
+    text-align: center; /*Centram el footer. */
+    flex: 0 0 100%; /*El footer té que ocupar tota l'amplada, sinó quedaría baix el main. */
+}

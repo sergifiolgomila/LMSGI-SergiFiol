@@ -1,0 +1,54 @@
+header {
+    background-color: darkgreen; /*Color de fons ver. */
+    color : white; /*Text blanc. */
+    text-align: center;
+}
+nav ul {
+    list-style: none; /*Llevam els icones que porten per defecte les llistes <ul> . */
+    display : flex; /*Activam flexbox. */
+    gap: 20px; /*Separam els elements de navegació, perquè sinó queden solapats. */
+}
+
+nav a {
+    color : lightyellow; /*Canviem el color a groc. */
+}
+
+body {
+    background-color: lightgreen; /*Color de fons de la pàgina. */
+    border-left: 10px solid darkgreen; /*Cream voreres del mateix color que el header y el footer. */
+    border-right: 10px solid darkgreen;
+}
+
+blockquote {
+    background-color : lightyellow; /*Posam la cita de l'UNESCO amb un altre fons per a que destaqui. */
+    box-shadow: 0 5px 8px lightslategray; /*Indicam cuants pixels volem d'ombra i el color. */
+    
+}
+
+table, th, td {
+    border: 2px solid black; /*Feim que la taula quedi ben enmarcada */
+}
+
+.figures {
+    display: flex; /*Activam flexbox per a que les imatges es puguin colocar horitzontalment. */
+    justify-content: center; /*Que les imatges quedin centrades. */
+    gap: 20px; /*Per a que no quedi una imatge d'amunt l'altre posam un petit gap entre elles. */
+}
+
+.figures img {
+    width: 25vw; /*Indicam que cada imatge ocupi un 25% de l'amplada de pantalla. */
+    height: 220px;
+}
+
+.links a {
+    color: black; /*Els hiperenllaços de color negre. */
+}
+
+footer {
+    font-weight: bold; /*Text del footer en negreta. */
+    background-color: darkgreen; /*Color de fons del peu de pàgina. */
+    color : white; /*Text blanc. */
+    text-align: center; /*Centram el footer. */
+    flex: 0 0 100%; /*El footer té que ocupar tota l'amplada. */
+}
+

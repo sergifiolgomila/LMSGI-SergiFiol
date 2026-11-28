@@ -1,0 +1,45 @@
+<!Doctype HTML>
+<html lang="ca"> <!-- Faltava especificar l'idioma del document. ERROR 1 -->
+<head>
+    <meta charset="UTF-8"> <!-- Faltava incloure la metadata de codificació de caràcters, que és bastant important. ERROR 2 -->
+    <meta name="viewport" content="width=device-width">
+    <title>Receptes de cuina</title> <!-- <title> no tancava, faltaba posar </title> ERROR 3 -->
+</head>
+
+<body>
+
+    <header>
+        <h1>Les millors receptes</h1>
+        <h2>Cuina casolana i tradició</h2> <!-- Hi havia dos elements <h1> dins el mateix encapçalament, el que no segueix molt bé la jerarquia semàntica adequada. ERROR 4 -->
+    </header>
+
+    <section>
+        <h3>Ingredients de la paella</h3> <!-- No té sentit que el títol de la secció tingui el mateix tamany que el de l'encapçalament, per seguir una jerarquia semàntica correcte canviem <h2> per <h3>. ERROR 5 -->
+        <ul>
+            <li>Arròs</li><!-- <li> no tancava, faltaba posar </li> ERROR 6 -->
+            <li>Pollastre</li>
+            <li>Tomàquet</li>
+        </ul>
+    </section>
+
+    <figure>
+        <img src="imatges/paella.jpg" width="400" alt="Una imatge d'una paella."> <!-- No tenim l'imatge de la paella, per tant hi hauría que incloure una descripció alternativa amb alt="" ERROR 7 -->
+        <figcaption> Imatge d'una paella cassolana. </figcaption>  <!-- <figcaption> no tancava, faltaba posar </figcaption> a més de introduir la descripció... (o també borrar l'element si no volem descripció) ERROR 8 -->
+    </figure>
+
+    <section>
+        <h3>Passos de preparació</h3> <!-- Mateix error que l'error x, així que no el comptem. -->
+        <ol>
+            <li>Sofregir el pollastre.</li> <!-- </lI> no tanca perquè la i estava en majúscules  ERROR 9 -->
+            <li>Afegir el tomàquet.</li>
+            <li>Incorporar l'arròs i el brou.</li>
+        </ol>
+    </section>
+
+    <a href="https://www.receptes.cat" target="_blank">Més receptes</a> <!-- El link estea entre cometes dobles  ERROR 10 -->
+
+    <footer>
+        <p>Autora: Maria García · 2025</p><!-- <p> no tancava, faltaba posar la / </p> ERROR 11 -->
+    </footer>
+</body> <!-- <body> no tancava, faltaba posar </body> ERROR 12 -->
+</html>
